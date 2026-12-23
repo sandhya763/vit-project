@@ -1,0 +1,3 @@
+{"type":"fingerprint.assigned","event_id":"SAMPLE-1","centre_id":"SIM-1","centre_name":"Sample Centre","exam_id":"SIM-EXAM","status":"SIMULATED assigned","timestamp":"2026-01-01T09:00:00Z"}
+{"type":"blockchain.verified","event_id":"SAMPLE-2","centre_id":"SIM-1","status":"SIMULATED","network":"none","contract_status":"SIMULATED"}
+{"type":"alert.release","event_id":"SAMPLE-3","centre_id":"SIM-1","room":"administration","severity":"high","message":"SIMULATED failed release authorisation"}

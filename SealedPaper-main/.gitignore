@@ -1,0 +1,69 @@
+# Environment files and secrets. Keep only explicitly named templates.
+**/.env
+**/.env.*
+!**/.env.example
+
+# Private keys, certificates, credential stores, and local database files.
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*.sqlite
+*.sqlite3
+*.db
+
+# Python environments, bytecode, and test/type/lint caches.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# JavaScript dependencies and build output.
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+
+# Unity-generated content.
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+
+# IDE and operating-system files.
+.idea/
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.vs/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local runtime data, logs, and generated artifacts.
+var/
+fp_storage/
+artifacts/
+cache/
+*.log
+*.tmp
+*.bak
+*.zip
+
+# Examination documents and generated answer-bearing paper inputs are not for
+# public distribution. Module sample generators can recreate local demo files.
+*.pdf
+modules/06_pdf_generation/samples/
